@@ -76,3 +76,7 @@ print(response)
 ### RESULT:
 
 Thus, the LangChain Expression Language (LCEL) expression was successfully designed and implemented using three input parameters (email_content, tone, and objective) and three key components: Prompt, Model, and Output Parser. The components were connected using the LCEL pipe (|) operator to generate a professional email reply based on the given input.
+
+
+### OUTPUT:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e32f037f-ab45-494f-b862-dbd63f5778d6" />
